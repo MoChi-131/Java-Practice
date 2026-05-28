@@ -27,4 +27,36 @@ javac *.java
 java main
 ```
 
+## Example input/output
+
+- `input.txt` contains the raw sample text data.
+- `stopwords.txt` contains common stopwords that should be filtered out.
+
+When you run `main`, the output includes:
+- `Removed list:` — the input text split into words with stopwords removed.
+- `Insertion sort:` — the filtered list sorted by insertion sort.
+- `Merge sort:` — the filtered list sorted by merge sort.
+- Timing information for sorting 100, 200, and 500 words.
+- The number of move operations recorded by each sorting algorithm.
+
+Sample output:
+```text
+Removed list:
+[Cybersecurity, now, listed, top, priorities, globally, according, latest, Annual, Global, CEO, Survey, by, PwC, sitting, only, behind, pandemic, terms, extreme, concerns, ...]
+Insertion sort:
+[... sorted words ...]
+Time taken to sort 100 words: 1234 microsecond(s)
+Time taken to sort 200 words: 2345 microsecond(s)
+Time taken to sort 500 words: 3456 microsecond(s)
+Number of move: 1234
+Merge sort:
+[... sorted words ...]
+Time taken to sort 100 words: 567 microsecond(s)
+Time taken to sort 200 words: 678 microsecond(s)
+Time taken to sort 500 words: 789 microsecond(s)
+Number of move: 1234
+```
+
+> Note: Actual timing values vary by system and input size.
+
 > Note: The `main.java` file is the driver program for Homework 2.

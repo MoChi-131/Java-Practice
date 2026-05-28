@@ -65,4 +65,39 @@ javac *.java
 java main
 ```
 
+## Example input/output
+
+### Homework 1, Question 1
+- Run `Assignment1` to execute the primary assignment logic. This question does not require a separate input file.
+- Example output will include the results of the assignment and any test-driven behavior from `Assignment1Test` when executed.
+
+### Homework 1, Question 2
+- Run `Assignment1` in `HW1/Q2` to load and format date data from `dates.txt`.
+- Example output will show the loaded date records after parsing and formatting by `DataApp`.
+
+### Homework 2
+- `HW2/input.txt` contains sample text.
+- `HW2/stopwords.txt` contains common stopwords that will be removed.
+- Running `main` produces a filtered word list and then sorts it with insertion sort and merge sort.
+
+Sample output:
+```text
+Removed list:
+[Cybersecurity, now, listed, top, priorities, globally, according, latest, Annual, Global, CEO, Survey, by, PwC, sitting, only, behind, pandemic, terms, extreme, concerns, ...]
+Insertion sort:
+[... sorted words ...]
+Time taken to sort 100 words: 1234 microsecond(s)
+Time taken to sort 200 words: 2345 microsecond(s)
+Time taken to sort 500 words: 3456 microsecond(s)
+Number of move: 1234
+Merge sort:
+[... sorted words ...]
+Time taken to sort 100 words: 567 microsecond(s)
+Time taken to sort 200 words: 678 microsecond(s)
+Time taken to sort 500 words: 789 microsecond(s)
+Number of move: 1234
+```
+
+> Note: Actual timing values vary by system and input size.
+
 > Note: If any classes use packages or require a different entry point, adjust the `java` command accordingly.
